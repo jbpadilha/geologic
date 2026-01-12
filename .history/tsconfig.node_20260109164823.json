@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "composite": true,          // Allows this config to be referenced by the main tsconfig
+    "skipLibCheck": true,
+    "module": "ESNext",         // Vite uses ES Modules for config
+    "moduleResolution": "bundler",
+    "allowSyntheticDefaultImports": true
+  },
+  "include": ["vite.config.ts"] // Only applies to the config file itself
+}
